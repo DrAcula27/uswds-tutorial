@@ -4,7 +4,7 @@ A tutorial project to learn about installing, compiling, and customizing with US
 
 ## Requirements
 
-- Node v18
+- Node v20
 - Git
 - Access to a terminal application
 - A text editor
